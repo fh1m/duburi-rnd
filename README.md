@@ -117,7 +117,7 @@ pip install pymavlink ultralytics opencv-python
 ### Build
 
 ```bash
-cd /home/duburi/workspaces/duburi_ws
+cd duburi-rnd              # wherever you cloned it
 colcon build            # builds all 8 packages (~5s clean)
 source install/setup.bash
 ```
