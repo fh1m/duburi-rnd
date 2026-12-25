@@ -1,6 +1,6 @@
 # 12 — Code Reference: Post-Refactor Module Map
 
-> **Commit:** `d0a48d6` — "BlueOS+Jetson bring-up guide and HEARTBEAT source gating fix"  
+> **Commit:** `7578d54` — "BlueOS+Jetson bring-up guide and HEARTBEAT source gating fix"  
 > **Date:** 2026-03-28  
 > **Total:** 80 Python source files across 10 packages (~10,556 lines)
 
